@@ -1,58 +1,70 @@
-# Hi, I'm Minazur Rahman 👋
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=minazurrahman"><img src="https://www.gitskins.com/api/section/hero?username=minazurrahman&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197104539%3Fu%3D5889281fbcb25fef7cf8dfbddae4dd6a8ab2b9f6%26v%3D4" alt="minazurrahman hero visual" /></a>
+</p>
 
-Computer Science undergraduate passionate about full-stack development, software engineering, and applied machine learning.
+<p align="center"><b>Minazur Rahman Minhaz</b> · Frontend or full-stack engineer<br/><sub>Hi, I'm Minazur Rahman 👋
 
-## About Me
+Computer Science undergraduate passionate about full-stack development, software engineering, and applied machine learning.</sub></p>
 
-* 🎓 B.Sc. in Computer Science at the University of Asia Pacific
-* 💻 Building full-stack applications using MERN and Django
-* 🔬 Researching explainable retail demand forecasting with deep learning
-* 🌱 Currently exploring scalable web architectures and AI-driven systems
-* 🏆 Recipient of the Vice Chancellor's Award (4×)
+<p align="center"><a href="https://github.com/minazurrahman">GitHub</a> · <a href="https://minazur-rahman.vercel.app">Website</a></p>
 
-## Tech Stack
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-**Languages**
-JavaScript, Python, Java, C, SQL
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=minazurrahman&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197104539%3Fu%3D5889281fbcb25fef7cf8dfbddae4dd6a8ab2b9f6%26v%3D4" alt="minazurrahman projects visual" />
+</p>
 
-**Frontend**
-React, Vite, Tailwind CSS, DaisyUI, HTML, CSS, Bootstrap
+- [Navora](https://github.com/MinazurRahman/Navora) · ★ 1
+- [ThinkBoard](https://github.com/MinazurRahman/ThinkBoard) · ★ 0 — A MERN-based note taking application with secure backend APIs and MongoDB integration.
+- [TicketNao](https://github.com/MinazurRahman/TicketNao) · ★ 0 — TicketNao is a modern bus ticket booking system built with Django. It enables users to search and bo
+- [Zestora](https://github.com/MinazurRahman/Zestora) · ★ 0 — Zestora is a Django-based recipe sharing platform where users can discover, create, and share recipe
+- [portfolio](https://github.com/MinazurRahman/portfolio) · ★ 0 — Personal portfolio built with JavaScript, featuring projects and web development work.
+- [P2P-network-](https://github.com/MinazurRahman/P2P-network-) · ★ 0 — p2p network assignment
 
-**Backend**
-Node.js, Express.js, Django
+</details>
 
-**Databases**
-MongoDB, Microsoft SQL Server
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-**Tools & Platforms**
-Git, GitHub, Postman, Render, MongoDB Atlas, Upstash Redis
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=minazurrahman&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197104539%3Fu%3D5889281fbcb25fef7cf8dfbddae4dd6a8ab2b9f6%26v%3D4" alt="minazurrahman stack visual" />
+</p>
 
-## Featured Projects
+</details>
 
-### 📝 ThinkBoard
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-Full-stack MERN note management application with REST APIs, MongoDB integration, Redis-based rate limiting, and cloud deployment.
+<b>7</b> public repositories, <b>1</b> stars, <b>60</b> contributions in the last year, a longest streak of <b>6</b> days and <b>1</b> followers.
 
-### 🍳 Zestora
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=minazurrahman&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197104539%3Fu%3D5889281fbcb25fef7cf8dfbddae4dd6a8ab2b9f6%26v%3D4" alt="minazurrahman stats visual" />
+</p>
 
-Recipe sharing platform built with Django featuring Google OAuth, social interactions, advanced search, and PDF export.
+</details>
 
-### 🎫 TicketNao
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-Multi-transport ticket booking platform supporting bus, train, air, and ship reservations.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=minazurrahman&theme=neon" alt="minazurrahman contribution activity" />
+</p>
 
-## Research
+</details>
 
-**Causal Dynamic Probabilistic HNAM for Explainable Retail Demand Forecasting**
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-Developing an interpretable forecasting framework that combines causal price-effect modeling with probabilistic deep learning techniques using the M5 Forecasting dataset.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=minazurrahman&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197104539%3Fu%3D5889281fbcb25fef7cf8dfbddae4dd6a8ab2b9f6%26v%3D4" alt="minazurrahman social visual" />
+</p>
 
-## Connect With Me
+</details>
 
-* 🌐 Portfolio: https://minazur-rahman.vercel.app
-* 💼 LinkedIn: https://linkedin.com/in/minazur-rahman-290131239
-* 📧 Email: [minhazur077@gmail.com](mailto:minhazur077@gmail.com)
-
----
-
-*"Building practical software while continuously learning and improving."*
+<p align="center"><sub>Minazur Rahman Minhaz · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=minazurrahman">GitSkins</a></sub></p>
