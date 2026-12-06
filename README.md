@@ -52,12 +52,7 @@ A personal portfolio showcasing projects and web development work.
 
 **Built with:** JavaScript • HTML • CSS
 
-### ⛓️ [BlockChainLAB](https://github.com/MinazurRahman/BlockChainLAB)
-[![Source](https://img.shields.io/badge/View-Source-111827?style=for-the-badge&logo=github)](https://github.com/MinazurRahman/BlockChainLAB)
 
-Blockchain laboratory coursework exploring blockchain concepts and Python implementations.
-
-**Built with:** Python
 
 </details>
 
